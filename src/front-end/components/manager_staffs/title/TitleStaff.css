@@ -1,0 +1,79 @@
+/* === Wrapper stays at the top === */
+.title-wrapper {
+  width: 100%;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  padding-top: 60px; /* space from top */
+  padding-bottom: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+/* === Title Container === */
+.title-container {
+  position: relative;
+  text-align: center;
+  display: inline-block;
+}
+
+/* === Triangle Image === */
+.triangle {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 160px;
+  max-width: 18vw;
+  opacity: 0.8;
+  transform: translateX(-50%);
+  z-index: 0;
+}
+
+/* === Blue Line === */
+.blue-bar {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 280px;
+  height: 18px;
+  background-color: #69cdf1;
+  border-radius: 20px;
+  z-index: 0;
+}
+
+/* === Title Text === */
+.title-text {
+  position: relative;
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+  font-size: clamp(2rem, 3vw, 2.8rem);
+  letter-spacing: 0.3em;
+  color: #000;
+  z-index: 1;
+  line-height: 1.2;
+  margin: 40px 0;
+}
+
+/* === Responsive Adjustments === */
+@media (max-width: 768px) {
+  .triangle {
+    width: 120px;
+  }
+
+  .blue-bar {
+    width: 200px;
+    height: 14px;
+  }
+
+  .title-text {
+    font-size: clamp(1.4rem, 5vw, 2rem);
+  }
+
+  .title-wrapper {
+    padding-top: 40px;
+    padding-bottom: 30px;
+  }
+}

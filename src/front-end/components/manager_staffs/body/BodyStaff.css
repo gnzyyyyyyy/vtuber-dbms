@@ -1,0 +1,207 @@
+/* ===== BODY CONTENT AFTER SIDEBAR ===== */
+.talents-container {
+  padding: 40px;
+  padding-left: 120px; /* pushes content right so it doesn't overlap sidebar */
+  width: calc(100% - 120px);
+  box-sizing: border-box;
+}
+
+/* Title styling */
+.talent-title {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+/* Top Section: Buttons + Search */
+.top-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+/* Button Group */
+.button-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.btn {
+  padding: 8px 18px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* Blue Add button */
+.btn.add {
+  background-color: #5eb6f5;
+  color: white;
+}
+
+/* Back button */
+.btn.back {
+  background-color: #aaa;
+  color: white;
+}
+
+/* Edit/Remove */
+.edit-btn {
+  background-color: #ffe28a;
+  padding: 5px 10px;
+  border-radius: 4px;
+  border: none;
+}
+
+.remove-btn {
+  background-color: #ff7a7a;
+  padding: 5px 10px;
+  border-radius: 4px;
+  border: none;
+  color: white;
+}
+
+/* Search Bar */
+.search-container {
+  position: relative;
+}
+
+.search-container input {
+  padding: 8px 30px 8px 12px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  width: 200px;
+}
+
+.search-icon {
+  position: absolute;
+  right: 10px;
+  top: 6px;
+}
+
+/* TABLE WRAPPER */
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+/* TABLE BASE STYLE */
+.talent-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: #d8ecff;
+  border-radius: 12px;
+  overflow: hidden;
+  text-align: center; /* ensures ALL cell text is centered */
+}
+
+/* HEADER STYLE */
+.talent-table th {
+  background: #8cd1ff;
+  padding: 14px 10px;
+  font-weight: 700;
+  font-size: 15px;
+  color: #000;
+  text-align: center; /* header centered */
+}
+
+/* CONTENT ROWS */
+.talent-table td {
+  padding: 12px 10px;
+  background-color: #e8f3ff;
+  border-bottom: 1px solid #c8e4ff;
+  text-align: center;   /* center columns */
+  vertical-align: middle;
+  font-size: 14px;
+}
+
+/* LAST ROW REMOVE BOTTOM BORDER */
+.talent-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* ACTION BUTTONS ALIGNMENT */
+.action-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+/* Edit Button */
+.edit-btn {
+  background-color: #ffe28a;
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* Remove Button */
+.remove-btn {
+  background-color: #ff7a7a;
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* Modal Layout */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: white;
+  padding: 25px;
+  width: 400px;
+  border-radius: 10px;
+}
+
+.form-group {
+  margin-bottom: 10px;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+
+  .talents-container {
+    padding-left: 100px; /* smaller screen = sidebar still respected */
+    padding-right: 20px;
+  }
+
+  .top-controls {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .search-container input {
+    width: 100%;
+  }
+
+  .modal-content {
+    width: 90%;
+  }
+}
